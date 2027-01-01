@@ -1,13 +1,11 @@
-# John Reinecke
+<h1>
+  <a href="https://vinishu.io/"><img align="right" width="34" src="assets/vinishu-shield-blue.png" alt="Vinishu"></a>
+  John Reinecke
+</h1>
 
-<p>
-  <a href="https://vinishu.io/"><img align="left" src="assets/vinishu-shield-blue.png" width="40" alt="Vinishu"></a>
-  <strong>Security Researcher &amp; Reverse Engineer</strong><br>
-  <a href="https://vinishu.io/">Vinishu</a> &nbsp;·&nbsp; Erfurt, Germany
-</p>
+**Security Researcher & Reverse Engineer** at&nbsp;[Vinishu](https://vinishu.io/)
 
-I study what gives bots away when they use the same browsers we do.
+> **We think like bots — so they don’t stand&nbsp;a&nbsp;chance.**\
+> Invisible protection for the modern web.
 
-I reverse engineer automation tools and look for mismatches between [browser fingerprints](https://vinishu.io/en/learn/browser-fingerprinting) and [TLS handshakes](https://vinishu.io/en/learn/ja3-ja4). At Vinishu, we use that research to detect bots without CAPTCHAs.
-
-[Vinishu SDK ↗](https://vinishu.io/en/products/sdk) &nbsp;·&nbsp; [@j0hndev on X ↗](https://x.com/j0hndev)
+Erfurt, Germany &nbsp;·&nbsp; [@j0hndev on X ↗](https://x.com/j0hndev)
